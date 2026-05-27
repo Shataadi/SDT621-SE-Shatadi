@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C89D1BBB-5A07-A7C5-B507-B73918209DBB}|SecC1\\SecC1.csproj|C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\secc1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C89D1BBB-5A07-A7C5-B507-B73918209DBB}|SecC1\\SecC1.csproj|solutionrelative:secc1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89D1BBB-5A07-A7C5-B507-B73918209DBB}|SecC1\\SecC1.csproj|c:\\users\\shata\\desktop\\sdt621_se_shatadi_20240842\\secc1\\secc1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C89D1BBB-5A07-A7C5-B507-B73918209DBB}|SecC1\\SecC1.csproj|solutionrelative:secc1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C89D1BBB-5A07-A7C5-B507-B73918209DBB}|SecC1\\SecC1.csproj|c:\\users\\shata\\desktop\\sdt621_se_shatadi_20240842\\secc1\\secc1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C89D1BBB-5A07-A7C5-B507-B73918209DBB}|SecC1\\SecC1.csproj|solutionrelative:secc1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\SecC1\\Form1.cs",
+              "RelativeDocumentMoniker": "SecC1\\Form1.cs",
+              "ToolTip": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\SecC1\\Form1.cs",
+              "RelativeToolTip": "SecC1\\Form1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:16:01.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\SecC1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SecC1\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\SecC1\\Form1.Designer.cs",
+              "RelativeToolTip": "SecC1\\Form1.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAArwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:10:42.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\SecC1\\Form1.cs",
+              "RelativeDocumentMoniker": "SecC1\\Form1.cs",
+              "ToolTip": "C:\\Users\\Shata\\Desktop\\SDT621_SE_Shatadi_20240842\\SecC1\\SecC1\\Form1.cs [Design]",
+              "RelativeToolTip": "SecC1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T08:04:12.853Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

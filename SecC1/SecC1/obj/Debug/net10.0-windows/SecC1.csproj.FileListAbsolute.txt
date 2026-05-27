@@ -1,0 +1,16 @@
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\bin\Debug\net10.0-windows\SecC1.exe
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\bin\Debug\net10.0-windows\SecC1.deps.json
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\bin\Debug\net10.0-windows\SecC1.runtimeconfig.json
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\bin\Debug\net10.0-windows\SecC1.dll
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\bin\Debug\net10.0-windows\SecC1.pdb
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.Form1.resources
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.csproj.GenerateResource.cache
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.AssemblyInfoInputs.cache
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.AssemblyInfo.cs
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.csproj.CoreCompileInputs.cache
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.dll
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\refint\SecC1.dll
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.pdb
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\SecC1.genruntimeconfig.cache
+C:\Users\Shata\Desktop\SDT621_SE_Shatadi_20240842\SecC1\SecC1\obj\Debug\net10.0-windows\ref\SecC1.dll
